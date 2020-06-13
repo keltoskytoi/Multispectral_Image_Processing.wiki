@@ -1,1 +1,1 @@
-Footer test
+Now you are ready to proceed with the exercises in the chapter!
