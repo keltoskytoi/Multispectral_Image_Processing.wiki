@@ -37,7 +37,7 @@ Alternatively you can always install packages by clicking the drop-down menu **T
 you make if reproducible for future execution and others to reproduce your workflow on any other computer.
 
 b. Install the packages **raster**, **rgdal**, **gdalUtils**, **mapview**, **sp**, **spData**, **sf**, **tools**, **RStoolbox**, 
-   **rgeos**, **lattice**, **ggplot2**, **RColorBrewer**, **signal** and **rootSolve**!
+   **rgeos**, **lattice**, **ggplot2**, **RColorBrewer**, **signal** and **rootSolve**
    
    `install.packages(c("raster", "rgdal", "gdalUtils", "mapview", "sp", "spData", "sf", "tools", "RStoolbox", "rgeos", "lattice", 
     "ggplot2", "RColorBrewer", "signal", "rootSolve"))` 
@@ -73,6 +73,7 @@ Executing this script for the first time it sets a folder structure for this pro
 The directory of this chapter contains the folders Metashape_raw data, RGB_raw and Spect_raw. All the other folders will be set executing this script for the first time. 
 
 `paths<-link2GI::initProj(projRootDir = projRootDir,
+
                         projFolders = c("RGB_raw/", "Spect_raw/", 
                                          "RGB_corr/", "Spect_corr/",
                                          "RGB_crp/", "Spect_crp/",
