@@ -2,10 +2,22 @@
 
 This wiki shall guide you through the installation process of QGIS (because of GDAL), R, RTools, RStudio and the packages needed for the completion this chapter on a Windows based computer.
 
-First step: 
-Install QGIS though the OSGeo4W network installer from [here](https://www.qgis.org/en/site/forusers/download). Choose the OSGeo4W installer version according to your Windows version (64 or 32 bit). In the installer choose #Desktop Express Install# to install all the programs listed and ticked to get the latest QGIS release with the corresponding GDAL version. 
-This installation
+**First step:** 
+Download and install **QGIS** though the **OSGeo4W network installer** from [here](https://www.qgis.org/en/site/forusers/download). Choose the OSGeo4W installer version according to your Windows version (64 or 32 bit). In the installer select **Desktop Express Install** to install all the programs listed and ticked to get the latest QGIS release with the corresponding **GDAL** version. This may take some time and you will have to tick some boxes to agree to several licences. 
+This installation will set automatically the PATH variables for GDAL and thus R is going to use this GDAL version. You will run into problems if you have multiple GDAL versions (possibly from different GI programs) on your computer.
 
-First you must install R from the official project website (https://www.r-project.org - we recommend R version 3.6.3 (Holding the Windstock)), the version corresponding to the version of your operating system (Windows, Linux, MacOS). 
-Then you have to install RStudio a graphical user interface to R from the official RStudio website (https://rstudio.com/products/rstudio/download/), which makes it easy to work and create projects. 
+**Second step:** 
+First you will install R from the [the official R project website](https://www.r-project.org) for Windows. The code has been written using R version 3.6.3 (Holding the Windstock) but it also runs with the newest (4.X) R. 
+On the official R project website you will have to choose a [CRAN mirror](https://cran.r-project.org/mirrors.html), that is a URL to download from. It is strongly suggested to choose a location close to you. Once you've chosen your CRAN mirror you will click on **Download R for Windows** and on the next page you will see **base** and either you can click on it to download R or on "install R for the first time". 
 
+**Third step:**
+Additionally you will have to download and install **Rtools** to be able to build R & R packages on Windows and to be able to download and compile R packages from github. You will see this on the CRAN mirror under base. 
+
+**Fourth step:**
+Subsequently you will install RStudio Desktop, a graphical user interface to R from the [official RStudio website](https://rstudio.com/products/rstudio/download/) for Windows 10/8/7, which makes it easy to work with R and to create projects. 
+
+Note: it is advisable to keep your R and Rstudio updated!
+                   
+                    After installing these programs you are finally ready to start working with R!
+
+So, 
