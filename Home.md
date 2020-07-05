@@ -20,7 +20,7 @@ Note: it is advisable to keep your R and Rstudio updated!
                    
                     After installing these programs you are finally ready to start working with R!
 
-**Installing the packages for the completion of the chapter**
+**Setting up R and RStudio for the completion of the exercises of the chapter**
 
 1. Open RStudio.  
 
@@ -29,13 +29,29 @@ Note: it is advisable to keep your R and Rstudio updated!
 3. Four windows are visible in the RStudio GUI. The bottom right one displays multiple tabs. The first tab contains the files. Because you opened a project, you are automatically in the project folder and see all the R.files and folders of the project. 
 Open the R.files with the subsequent numbers: 00_, 0_, 1_, 2_ and 3_!
 
-4. 
+4. You will start with the R.file 00_install_packages.R and install the packages needed for the project.
 
+a. Let's start with installing the **devtools** package which is one of the most important packages as it helps to install the packages 
+   that are in the developmental phase. Installing the devtools package can take some time, gives that your are has only base-packages. 
+      
+      `install.packages("devtools")`
 
+To execute a command highlight line 4 with the cursor of you mouse and click either **Run** (in right upper corner of the left upper window) or put the cursor the the beginning of the line and click **ctrl + Enter**. 
+Alternatively you can always install packages by clicking the drop-down menu **Tools  > Install Packages**, but by putting it in code 
+you make if reproducible for future execution and others to reproduce your workflow.
 
+b. Install the packages **raster**, **rgdal**, **gdalUtils**, **mapview**, **sp**, **spData**, **sf**, **tools**, **RStoolbox**, 
+   **rgeos**, **lattice**, **ggplot2**, **RColorBrewer**, **signal** and **rootSolve**!
+   
+      `install.packages(c("raster", "rgdal", "gdalUtils", "mapview", "sp", "spData", "sf", "tools", "RStoolbox", "rgeos", "lattice", 
+       "ggplot2", "RColorBrewer", "signal", "rootSolve"))` 
 
+This can also take some time.
 
+c. Now install with devtools the packages link2GI and uavRst form github!
 
+      `devtools::install_github("r-spatial/link2GI", ref = "master", dependencies = TRUE, force = TRUE)`
+      `devtools::install_github("gisma/uavRst", ref = "master", dependencies = TRUE, force= TRUE)`
 
 
 
