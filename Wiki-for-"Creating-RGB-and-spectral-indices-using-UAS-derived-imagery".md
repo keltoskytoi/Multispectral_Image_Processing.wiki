@@ -61,4 +61,13 @@ Anyways if R is complaining at any given time that a package is missing, you can
 
 **Setting up the working environment for the chapter**
 
+As already stated in the .Rmd of this repository, the Rfiles build up on each other. But, after the installation of the R packages you will only use 3 of the R.files. 
+It was also mentioned, that the Rfile **0_library_n_prep.R** does not need to be executed, but it is very important for the whole project because it contains a list of all packages which have to be loaded in R at the beginning of each project. Also in this script it is tested if you have a valid GDAL installation (which you should have by having installed QGIS at the beginnig). 
 
+1. The Rfile you will be executing each time you will open this R project is **1_set_up_working_envrnmnt.R**, which script as described in the .Rmd file cleans the memory of R, reads the library (0_library_n_prep.R) and creates and sets a folder structure on your computer. 
+
+Executing this script for the first time it sets a folder structure for this project on your computer. Thus, you will have to change the path of the projRootDir to where you placed the directory of this chapter. 
+
+`projRootDir <- "D:/Multispectral_Image_Processing/"` <- "**your_path_on_the_computer**/Multipsectral_Image_Processing"
+
+The directory of this chapter will contain Metashape raw data and the folders RGB_raw and Spect_raw. All the other folders will be set executing this script for the first time.  
