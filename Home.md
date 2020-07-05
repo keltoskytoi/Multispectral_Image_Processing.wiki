@@ -2,25 +2,21 @@
 
 This wiki shall guide you through the installation process of QGIS (because of GDAL), R, RTools, RStudio and the packages needed for the completion this chapter on a Windows based computer.
 
-**First step:** 
-Download and install **QGIS** though the **OSGeo4W network installer** from [here](https://www.qgis.org/en/site/forusers/download). Choose the OSGeo4W installer version according to your Windows version (64 or 32 bit). In the installer select **Desktop Express Install** to install all the programs listed and ticked to get the latest QGIS release with the corresponding **GDAL** version. This may take some time and you will have to tick some boxes to agree to several licences. 
+1. **Download and install QGIS** though the **OSGeo4W network installer** from [here](https://www.qgis.org/en/site/forusers/download). Choose the OSGeo4W installer version according to your Windows version (64 or 32 bit). In the installer select **Desktop Express Install** to install all the programs listed and ticked to get the latest QGIS release with the corresponding **GDAL** version. This may take some time and you will have to tick some boxes to agree to several licences. 
 This installation will set automatically the PATH variables for GDAL and thus R is going to use this GDAL version. You will run into problems if you have multiple GDAL versions (possibly from different GI programs) on your computer.
 
-**Second step:** 
-First you will install R from the [the official R project website](https://www.r-project.org) for Windows. The code has been written using R version 3.6.3 (Holding the Windstock) but it also runs with the newest (4.X) R. 
+2. **Install R** from the [the official R project website](https://www.r-project.org) for Windows. The code has been written using R version 3.6.3 (Holding the Windstock) but it also runs with the newest (4.X) R. 
 On the official R project website you will have to choose a [CRAN mirror](https://cran.r-project.org/mirrors.html), that is a URL to download from. It is strongly suggested to choose a location close to you. Once you've chosen your CRAN mirror you will click on **Download R for Windows** and on the next page you will see **base** and either you can click on it to download R or on "install R for the first time". 
 
-**Third step:**
-Additionally you will have to download and install **Rtools** to be able to build R & R packages on Windows and to be able to download and compile R packages from github. You will see this on the CRAN mirror under base. 
+3. Additionally you will have to download and install **Rtools** to be able to build R & R packages on Windows and to be able to download and compile R packages from github. You will see this on the CRAN mirror in the list below base. 
 
-**Fourth step:**
-Subsequently you will install RStudio Desktop, a graphical user interface to R from the [official RStudio website](https://rstudio.com/products/rstudio/download/) for Windows 10/8/7, which makes it easy to work with R and to create projects. 
+4. Subsequently you will **install RStudio Desktop**, a graphical user interface to R from the [official RStudio website](https://rstudio.com/products/rstudio/download/) for Windows 10/8/7, which makes it easy to work with R and to create projects. 
 
 Note: it is advisable to keep your R and Rstudio updated!
                    
-                    After installing these programs you are finally ready to start working with R!
+                    After installing these programs you are ready to start setting up your R & RStudio!
 
-**Setting up R and RStudio for the completion of the exercises of the chapter**
+**Setting up R and RStudio**
 
 1. Open RStudio.  
 
@@ -34,28 +30,35 @@ Open the R.files with the subsequent numbers: 00_, 0_, 1_, 2_ and 3_!
 a. Let's start with installing the **devtools** package which is one of the most important packages as it helps to install the packages 
    that are in the developmental phase. Installing the devtools package can take some time, gives that your are has only base-packages. 
       
-      `install.packages("devtools")`
+   `install.packages("devtools")`
 
 To execute a command highlight line 4 with the cursor of you mouse and click either **Run** (in right upper corner of the left upper window) or put the cursor the the beginning of the line and click **ctrl + Enter**. 
 Alternatively you can always install packages by clicking the drop-down menu **Tools  > Install Packages**, but by putting it in code 
-you make if reproducible for future execution and others to reproduce your workflow.
+you make if reproducible for future execution and others to reproduce your workflow on any other computer.
 
 b. Install the packages **raster**, **rgdal**, **gdalUtils**, **mapview**, **sp**, **spData**, **sf**, **tools**, **RStoolbox**, 
    **rgeos**, **lattice**, **ggplot2**, **RColorBrewer**, **signal** and **rootSolve**!
    
-      `install.packages(c("raster", "rgdal", "gdalUtils", "mapview", "sp", "spData", "sf", "tools", "RStoolbox", "rgeos", "lattice", 
-       "ggplot2", "RColorBrewer", "signal", "rootSolve"))` 
+   `install.packages(c("raster", "rgdal", "gdalUtils", "mapview", "sp", "spData", "sf", "tools", "RStoolbox", "rgeos", "lattice", 
+    "ggplot2", "RColorBrewer", "signal", "rootSolve"))` 
 
 This can also take some time.
 
 c. Now install with devtools the packages link2GI and uavRst form github!
 
-      `devtools::install_github("r-spatial/link2GI", ref = "master", dependencies = TRUE, force = TRUE)`
-      `devtools::install_github("gisma/uavRst", ref = "master", dependencies = TRUE, force= TRUE)`
+  `devtools::install_github("r-spatial/link2GI", ref = "master", dependencies = TRUE, force = TRUE)`
 
+  `devtools::install_github("gisma/uavRst", ref = "master", dependencies = TRUE, force= TRUE)`
 
+d. If thew package **glcm** would not be avialable on CRAN you can install it from github! Before doing so, please check in the bottom right 
+   window in thew Packages tab is you have **glcm** already installed.
 
+   `devtools::install_github("azvoleff/glcm")`
 
+Anyways if R is complaining at any given time that a package is missing, you can install packages by typing in the console `install.packages()` or by clicking the drop-down menu **Tools  > Install Packages** as mentioned above. 
 
+                     Now, you can finally prepare R & RStudio for the exercises of this chapter!
+
+**Setting up the working environment for the chapter**
 
 
