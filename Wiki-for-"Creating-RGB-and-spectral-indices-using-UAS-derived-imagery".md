@@ -70,4 +70,15 @@ Executing this script for the first time it sets a folder structure for this pro
 
 `projRootDir <- "D:/Multispectral_Image_Processing/"` <- "**your_path_on_the_computer**/Multipsectral_Image_Processing"
 
-The directory of this chapter will contain Metashape raw data and the folders RGB_raw and Spect_raw. All the other folders will be set executing this script for the first time.  
+The directory of this chapter contains the folders Metashape_raw data, RGB_raw and Spect_raw. All the other folders will be set executing this script for the first time. 
+
+`paths<-link2GI::initProj(projRootDir = projRootDir,
+                         projFolders = c("RGB_raw/", "Spect_raw/", 
+                                         "RGB_corr/", "Spect_corr/",
+                                         "RGB_crp/", "Spect_crp/",
+                                         "indices_RGB/", "indices_spect/") ,
+                         global = TRUE,
+                         path_prefix = "path_")`
+
+When executing the script the subsequent times is merely sets the previously created folder structure in the R project, because when you closed and reopen RStudio, it's memory can have the environment setting but they are not active. This is why it is the easiest to run  `rm(list=ls())` each time you want to close 
+
