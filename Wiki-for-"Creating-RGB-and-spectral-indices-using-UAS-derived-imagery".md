@@ -72,9 +72,8 @@ Executing this script for the first time it sets a folder structure for this pro
 
 The directory of this chapter contains the folders Metashape_raw data, RGB_raw and Spect_raw. All the other folders will be set executing this script for the first time. 
 
-`paths<-link2GI::initProj(projRootDir = projRootDir,
-
-                        projFolders = c("RGB_raw/", "Spect_raw/", 
+`paths<-link2GI::initProj(projRootDir = projRootDir,`
+                        `projFolders = c("RGB_raw/", "Spect_raw/", 
                                          "RGB_corr/", "Spect_corr/",
                                          "RGB_crp/", "Spect_crp/",
                                          "indices_RGB/", "indices_spect/") ,
