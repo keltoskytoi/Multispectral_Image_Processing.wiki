@@ -78,7 +78,7 @@ The Rfile you will be executing each time you will open this R project is **1_se
 Executing this script for the first time it sets a folder structure for this project on your computer. Thus, you will have to change the path of the projRootDir to where you placed the directory of this chapter. 
 
 `projRootDir <- "D:/Multispectral_Image_Processing/"` 
-= "**your_path_on_the_computer**/Multipsectral_Image_Processing"
+"**your_path_on_the_computer**/Multipsectral_Image_Processing"
 
 The directory of this chapter contains the folders Metashape_raw data, RGB_raw and Spect_raw. All the other folders will be set executing this script for the first time. 
 
