@@ -80,7 +80,7 @@ Executing this script for the first time it sets a folder structure for this pro
 `projRootDir <- "D:/Multispectral_Image_Processing/"` 
 "**your_path_on_the_computer**/Multipsectral_Image_Processing"
 
-The directory of this chapter contains the folders Metashape_raw data, RGB_raw and Spect_raw. All the other folders will be set executing this script for the first time. 
+The directory of this chapter contains the folders Metashape_raw data, RGB_raw and Spect_raw. All the other folders will be set by executing this script for the first time. 
 
 `paths<-link2GI::initProj(projRootDir = projRootDir,`
 
