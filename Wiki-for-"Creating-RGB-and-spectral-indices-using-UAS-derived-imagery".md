@@ -44,13 +44,22 @@ b. Install the packages **raster**, **rgdal**, **gdalUtils**, **mapview**, **sp*
 
 This can also take some time.
 
-c. Now install with devtools the packages link2GI and uavRst form github!
+c. Now install with devtools the packages link2GI and uavRst form github (if not available on CRAN)!
 
   `devtools::install_github("r-spatial/link2GI", ref = "master", dependencies = TRUE, force = TRUE)`
 
   `devtools::install_github("gisma/uavRst", ref = "master", dependencies = TRUE, force= TRUE)`
 
-d. If thew package **glcm** would not be avialable on CRAN you can install it from github! Before doing so, please check in the bottom right 
+d. In case there is a problem with the installation of uavRst from Github, please install the following packages from the archive: 
+
+   `devtools::install_url('http://cran.r-project.org/src/contrib/Archive/spatial.tools/spatial.tools_1.6.2.tar.gz')`
+
+   `devtools::install_url('http://cran.r-project.org/src/contrib/Archive/velox/velox_0.2.0.tar.gz')`
+
+If you have further problems installing uavRst, read the error messages carefully and follow the advice (install other missing packages e.g)
+and consult the Github page of uavRst.
+
+e. If the package **glcm** would not be avialable on CRAN you can install it from github! Before doing so, please check in the bottom right 
    window in thew Packages tab is you have **glcm** already installed.
 
    `devtools::install_github("azvoleff/glcm")`
